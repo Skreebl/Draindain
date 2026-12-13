@@ -1,7 +1,7 @@
 {
   "id": "calculadora v1.4",
-  "name": "DrainCalc 2.0",
-  "short_name": "DrainCalc 2.0",
+  "name": "DrainCalc 2",
+  "short_name": "DrainCalc 2",
   "start_url": "/Draindain/index.html",
   "scope": "/Draindain/",
   "display": "standalone",
